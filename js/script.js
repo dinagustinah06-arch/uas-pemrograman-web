@@ -1,17 +1,8 @@
 "use strict";
-
-/* =========================================================
-   script.js  -  JavaScript murni (vanilla)
-   Berisi: variabel, tipe data, percabangan, fungsi, array,
-   perulangan (for, for...of, break, continue), DOM,
-   addEventListener, validasi form, dan localStorage.
-   ========================================================= */
-
-// ---------- Variabel & tipe data ----------
-const KUNCI_STORAGE = "beasiswaku_pendaftar";   // string
-const MAKS_ALASAN = 300;                          // number
-let daftarBeasiswa = [];                          // array (diisi dari AJAX)
-let pendaftar = [];                               // array data pendaftar
+const KUNCI_STORAGE = "beasiswaku_pendaftar";  
+const MAKS_ALASAN = 300;                         
+let daftarBeasiswa = [];                         
+let pendaftar = [];                               
 let timerToast = null;
 
 // ---------- Fungsi bantu ----------
@@ -101,7 +92,7 @@ function hitungRingkasan() {
     const sisa = hitungSisaHari(terdekat.deadline);
     elNama.textContent = terdekat.nama;
     elSisa.textContent = sisa === 0 ? "Ditutup hari ini" : "Sisa " + sisa + " hari";
-    elSisa.style.color = sisa <= 7 ? "#B3382A" : "#14325A"; // ubah gaya lewat DOM
+    elSisa.style.color = sisa <= 7 ? "#B3382A" : "#BE185D"; 
     elTgl.textContent = "Batas pendaftaran: " + formatTanggal(terdekat.deadline);
   } else {
     elNama.textContent = "Semua pendaftaran sudah ditutup";
@@ -113,11 +104,11 @@ function hitungRingkasan() {
 // ---------- Isi pilihan beasiswa pada form ----------
 function isiPilihanBeasiswa() {
   const select = document.getElementById("beasiswa-pilih");
-  select.length = 1; // sisakan opsi pertama
+  select.length = 1; 
 
   for (const b of daftarBeasiswa) {
     if (hitungSisaHari(b.deadline) < 0) {
-      continue; // beasiswa tutup tidak ditampilkan
+      continue; 
     }
     const opsi = document.createElement("option");
     opsi.value = String(b.id);
