@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 150" role="img" aria-label="Topi wisuda di atas tumpukan buku">
+  <rect x="30" y="112" width="160" height="16" rx="3" fill="#14325a"/>
+  <rect x="40" y="96" width="140" height="16" rx="3" fill="#e9b02f"/>
+  <rect x="50" y="80" width="120" height="16" rx="3" fill="#1e7a5c"/>
+  <rect x="36" y="118" width="148" height="3" fill="#ffffff" opacity=".5"/>
+  <rect x="46" y="102" width="128" height="3" fill="#ffffff" opacity=".5"/>
+  <rect x="56" y="86" width="108" height="3" fill="#ffffff" opacity=".5"/>
+  <polygon points="110,18 190,48 110,78 30,48" fill="#14325a"/>
+  <path d="M70 62 v18 c0 8 80 8 80 0 v-18 l-40 16 z" fill="#0d2243"/>
+  <line x1="178" y1="52" x2="178" y2="84" stroke="#e9b02f" stroke-width="3"/>
+  <circle cx="178" cy="88" r="5" fill="#e9b02f"/>
+</svg>
